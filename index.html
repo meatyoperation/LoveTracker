@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LoveTracker 💌</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root { --rose: #e8365d; --cream: #fff9f5; --deep: #2d0a16; }
+
+    html, body {
+      height: 100%;
+      background: var(--cream);
+      font-family: 'Lato', sans-serif;
+    }
+
+    body {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 2rem;
+      background:
+        radial-gradient(ellipse at 30% 20%, #fce4ec88 0%, transparent 55%),
+        radial-gradient(ellipse at 70% 80%, #f8bbd088 0%, transparent 55%),
+        radial-gradient(ellipse at 50% 50%, #fff9f5 0%, #fce4ecaa 100%);
+      min-height: 100vh;
+    }
+
+    .heart-icon {
+      font-size: 5rem;
+      animation: heartbeat 1.4s ease-in-out infinite;
+      filter: drop-shadow(0 4px 18px #e8365d66);
+      margin-bottom: 1.5rem;
+    }
+    @keyframes heartbeat {
+      0%,100% { transform: scale(1); }
+      14% { transform: scale(1.25); }
+      28% { transform: scale(1); }
+      42% { transform: scale(1.18); }
+      56% { transform: scale(1); }
+    }
+
+    h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(2.2rem, 7vw, 3.5rem);
+      color: var(--deep);
+      line-height: 1.2;
+      margin-bottom: 0.5rem;
+    }
+    h1 em { font-style: italic; color: var(--rose); }
+
+    .subtitle {
+      font-size: clamp(0.9rem, 3vw, 1.1rem);
+      color: #9e5070;
+      letter-spacing: 0.08em;
+      font-weight: 300;
+      margin-bottom: 3rem;
+    }
+
+    .btn-enter {
+      display: inline-block;
+      text-decoration: none;
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(1rem, 4vw, 1.25rem);
+      border-radius: 50px;
+      padding: 0.85em 2.5em;
+      background: linear-gradient(135deg, #e8365d, #c0254a);
+      color: #fff;
+      box-shadow: 0 6px 24px #e8365d55;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      transition: transform 0.15s, box-shadow 0.15s;
+      border: none;
+      cursor: pointer;
+    }
+    .btn-enter:hover {
+      transform: scale(1.07);
+      box-shadow: 0 10px 32px #e8365d77;
+    }
+  </style>
+</head>
+<body>
+  <div class="heart-icon">💖</div>
+  <h1>Welcome to <em>LoveTracker</em></h1>
+  <p class="subtitle">a little question awaits you &nbsp;✨</p>
+  <a class="btn-enter" href="love_1.html">Open the Letter 💌</a>
+</body>
+</html>
